@@ -20,7 +20,6 @@ Each one comes from a real call site found while migrating a production consumer
 Json::arrayOrNull('"hi"');    // null
 Json::objectOrNull('[1,2]');  // null
 Json::arrayOrNull('{');       // still throws
-
 ```
 A JSON `null` is reported as `null` too, like any other shape that was not the one asked for.
 
@@ -31,7 +30,6 @@ There is no `listOrNull`, and no scalar variants. Nothing asked for them, and th
 ```php
 Json::normalize($stdClass);           // array<array-key, mixed>
 Json::normalizeNullable(null);        // null
-
 ```
 JSON's own rules apply: only public properties survive, and `INF`, `NAN`, resources, and malformed UTF-8 throw rather than degrade quietly. A value that does not encode to an object or array is a shape failure, exactly as it would be through `Json::array()`.
 
