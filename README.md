@@ -17,7 +17,7 @@ It also replaces `GuzzleHttp\Utils::jsonDecode()` and `GuzzleHttp\Utils::jsonEnc
 composer require sandermuller/json
 ```
 
-Requires PHP 8.3+. No runtime dependencies.
+Requires PHP 8.4+. No runtime dependencies.
 
 ## Usage
 
