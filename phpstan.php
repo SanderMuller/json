@@ -2,13 +2,4 @@
 
 use SanderMuller\PhpstanPreset\Preset;
 
-return Preset::package()
-    ->withParameters([
-        'type_perfect' => [
-            'narrow_param' => false,
-            'no_param_type_removal' => true,
-            'no_isset_on_object' => true,
-            'no_empty_on_object' => true,
-        ],
-    ])
-    ->build();
+return Preset::package()->build();
