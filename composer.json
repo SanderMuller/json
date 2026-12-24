@@ -31,7 +31,7 @@
         "rector/rector": "^2.9",
         "sandermuller/boost-skills": "^2.0.0",
         "sandermuller/package-boost-php": "^1.0",
-        "sandermuller/phpstan-preset": "^2.4",
+        "sandermuller/phpstan-preset": "^2.4.7",
         "stolt/lean-package-validator": "^5.7||^6.0",
         "symplify/phpstan-extensions": "^12.0"
     },
